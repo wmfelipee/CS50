@@ -1,0 +1,15 @@
+# Executaveis e arquivos de compilacao
+*.exe
+*.out
+*.o
+*.pdb
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Arquivos temporarios do sistema
+Thumbs.db
+.DS_Store
